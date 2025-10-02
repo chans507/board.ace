@@ -1,0 +1,19 @@
+package javaex12;
+//30. 클래스(Class) 매쏘드 연습
+public class Calculater 
+{
+	
+	//더하기
+	public int Plus(int x , int y)
+	{
+		return x + y;
+	}
+	
+	//빼기
+	
+	//곱하기
+	
+	//나누기
+	
+
+}

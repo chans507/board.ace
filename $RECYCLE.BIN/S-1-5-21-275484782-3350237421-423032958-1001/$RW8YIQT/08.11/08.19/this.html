@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <div class="div" onclick="a(this)">클릭!</div>
+        <p onclick="a(this)">클릭</p>
+
+        <script>
+            //this
+            //자바스크립트에서 this는 사용 위치에 따라 천차만별로 달라진다.
+            console.log(this)
+            //DOM 트리
+
+            function a(x){
+                console.log("a함수 실행", x)
+            }
+            a(2)
+
+            
+            function f(){
+                console.log(this)
+            }
+            f()
+
+            //name속성의 값이 dclass인 html요소들을 가져오는 자바스크립트 코드
+            document.getElementsByClassName("dclass");
+
+            //name속성의 값이 dname인 html요소들을 가져오는 자바스크립트 코드 
+            document.getElementsByName("dname");
+
+            function fn(){
+                return "java";
+            }
+            fn();
+            console.log(fn())
+
+
+
+            </script>
+            
+</body>
+</html>

@@ -1,0 +1,42 @@
+/*자바 기초 
+
+변수 : boolean 타입
+#boolean x = true
+
+변수 : 정수(integer)
+#int x = 15
+
+변수 : 실수(Float)
+#float x = -15
+#double y = (double)3.333
+
+변수 : 문자(character)
+#char x =  'A'
+
+변수 : 문자열(String)
+#String x = "A"
+
+논리 연산자
+#and(&&), or(||), not(!)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/

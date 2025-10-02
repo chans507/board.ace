@@ -1,0 +1,67 @@
+/*자바 기초 
+
+변수 : boolean 타입
+#boolean x = true
+
+변수 : 정수(integer)
+#int x = 15
+
+변수 : 실수(Float)
+#float x = -15
+#double y = (double)3.333
+
+변수 : 문자(character)
+#char x =  'A'
+
+변수 : 문자열(String)
+#String x = "A"
+
+논리 연산자
+#and(&&), or(||), not(!)
+
+조건문 if
+
+#19세 이상 음주가능
+ int age = 19;
+ if(age >= 19)
+	 { 음주가능(true)
+	 }else
+	 { 음주 불가(fales)}
+	 
+삼향 연산자 
+
+#n값 짝수 or 홀수
+ n = 3;
+ String s = ""
+ s = ( n % 2 == 0) ? "짝수" : "홀수"
+ 
+switch ~ case 문법 연습
+
+#n값 짝수 or 홀수
+ n
+
+
+	 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/

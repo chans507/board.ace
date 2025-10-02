@@ -1,0 +1,12 @@
+//24. person class를 이용하여 객체 생성 에졔
+package javaex09;
+
+public class test 
+{
+
+	public static void main(String[] args) 
+	{
+		
+	}
+
+}

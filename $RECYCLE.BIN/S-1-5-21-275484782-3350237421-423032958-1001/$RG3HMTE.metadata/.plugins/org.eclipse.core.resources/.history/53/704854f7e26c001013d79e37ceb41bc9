@@ -1,0 +1,25 @@
+package javaex14;
+
+//34. 생성자 오더로딩
+public class Car 
+{
+	String company;  //제조사
+	String name;     //차종
+	int    inch;     //휠크기
+	
+	//1번 생성자
+	public Car()
+	{
+		
+		System.out.println("1번 생성자가 실행됨");
+		
+		String name;
+		this.name    = "아반떼";
+		this.company = "현대";
+		this.inch    = 15;
+		
+		
+	}
+	
+	
+}

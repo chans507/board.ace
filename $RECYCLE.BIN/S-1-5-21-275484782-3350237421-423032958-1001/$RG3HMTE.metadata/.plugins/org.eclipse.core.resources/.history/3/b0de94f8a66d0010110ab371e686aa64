@@ -1,0 +1,13 @@
+import audi.*;  // import (페키지이름.클래스이름)
+import bmw.*;
+
+public class Test 
+{
+
+	public static void main(String[] args)
+	{
+		audi.Car c1 = new Car();
+		bmw.Car c2 = new Car(); 
+	}
+
+}

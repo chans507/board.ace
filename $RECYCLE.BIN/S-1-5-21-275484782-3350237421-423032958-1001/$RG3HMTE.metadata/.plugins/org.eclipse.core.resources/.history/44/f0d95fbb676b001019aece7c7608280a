@@ -1,0 +1,98 @@
+/*자바 기초 
+
+(1)변수 : boolean 타입
+#boolean x = true
+
+변수 : 정수(integer)
+#int x = 15
+
+변수 : 실수(Float)
+#float x = -15
+#double y = (double)3.333
+
+변수 : 문자(character)
+#char x =  'A'
+
+변수 : 문자열(String)
+#String x = "A"
+
+(2)논리 연산자
+#and(&&), or(||), not(!)
+
+(3)조건문 if
+
+#19세 이상 음주가능
+ int age = 17;
+ String s = "";
+ if(age >= 19)
+ {
+	s = "음주가능" ;
+ }else {
+	s = "음주불가능";
+ }
+ System.out.println(s);
+ 
+(4)삼향 연산자 
+#n값 짝수 or 홀수
+ int n = 4;
+ String s = "";
+ s = ( n % 2 == 0) ? "짝수" : "홀수";
+ System.out.println(s);
+
+(5)switch ~ case 문법 연습
+
+#n값 짝수 or 홀수
+ int n = 4;
+ switch(n % 2)
+ {
+ case 0 : 
+ 	System.out.println("짝수");
+	break;
+ default : 
+	System.out.println("홀수");
+	break;
+	}
+	
+(6) while 반복문 연습
+#while문을 이용하여 1~10까지  출력
+ int n =0;
+ while(n < 10)
+ {
+  n++;
+  System.out.println(n);
+  }
+  
+#2 구구단 출력하기(다중 반복문)
+ int y = 1;
+ while(y < 10) 
+ {
+	System.out.printf("%02d x %02d = %02d\n",x,y,(x * y));
+	y++;
+ }
+	System.out.println("-------------");
+	x++;
+
+	 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/

@@ -1,0 +1,25 @@
+//07.28º¹½À
+public class text0728 
+{
+
+	
+	public static void main(String[] args) 
+	{
+		int n = 4;
+		String s = "";
+		s = ( n % 2 ==0 ) ? "Â¦¼ö" : "È¦¼ö";
+		System.out.println(s);
+		
+		
+		
+		
+		
+		
+	}
+	 
+	 
+}
+
+			
+
+

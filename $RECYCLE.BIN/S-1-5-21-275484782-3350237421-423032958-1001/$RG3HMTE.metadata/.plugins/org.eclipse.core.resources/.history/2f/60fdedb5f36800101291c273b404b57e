@@ -1,0 +1,28 @@
+//04. System.out.println()연습
+
+public class PrinTest {
+
+	public static void main(String[] args) 
+	{
+		int n1 = 10;
+		int n2 = 20;
+		System.out.print("n1===>" + n1);
+		System.out.print("n");
+		System.out.print("n2===>" + n2);
+		
+		
+		int age = 24;
+		//당신의 나이는 24세 입니다.
+		System.out.print("\n당신의 나이는" + age + "\n세 입니다.");
+		
+		System.out.println("n1===>" + n1);
+		System.out.println("n1===>" + n2);		
+		
+		
+		//포멧 문자열 처리 
+		System.out.printf("정수=%d\n,"= 100);
+		
+		
+	}
+
+}

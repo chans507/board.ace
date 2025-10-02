@@ -1,0 +1,47 @@
+//7.25(테스트)
+
+public class Text2 
+{
+
+	public static void main(String[] args) 
+	{
+		
+		for(int n = 1; n <=100; n++)
+		{
+			if( n % 3 == 0 && n % 5 == 0)
+			{
+				System.out.println(n);
+			}
+		}
+
+		
+		// 다음 년도가 윤년 여부를 판단하여 
+		//윤년이다 혹은 윤년이 아닙니다
+		
+		int year = 2014;
+		if( year % 4 == 1) {
+			System.out.println("윤년이다");
+		}else
+		{
+			System.out.println("윤년이아니다");
+		}
+	}
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+}
+
+
+
+		
+	
+		

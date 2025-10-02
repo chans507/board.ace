@@ -1,0 +1,33 @@
+//07.28º¹½À
+public class text0728 
+{
+
+	
+	public static void main(String[] args) 
+	{
+		//switch
+		int n = 6;
+		String s = "";
+		switch( n % 2 )
+		{
+		case 0 : 
+			s = "Â¦¼ö";
+			break;
+		default : 
+			s = "È¦¼ö";
+			break;
+			
+		}
+		
+		
+		
+		
+		
+	}
+	 
+	 
+}
+
+			
+
+

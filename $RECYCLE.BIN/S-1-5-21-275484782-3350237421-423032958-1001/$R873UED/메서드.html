@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+    <style>
+        .highlight{
+            color:yellowgreen;
+        }
+        .a{
+            background-color: violet;
+        }
+    </style>
+</head>
+<body>
+    <div class="a">div</div>
+    <div id="pid">
+        div태그
+        <div>div1</div>
+    </div>
+    <script>
+        //jquery의 메서드(함수)
+        //html요소를 조작하는 함수
+        //1. 클래스 속성 조작
+        $(".a").addClass("highlight");
+        $(".a").removeClass("a");
+
+        //2. 문서 속성 조작
+        let divAttr = $("div").attr("class");
+        console.log(divAttr);
+        document.getElementsByTagName("div")[0].className;
+        //div태그를 가진 요소를 찾아 class속성의 값을 꺼내온다.
+
+        $("div").attr("id", "did");
+        document.getElementsByTagName("div")[0].id = "did";
+        //div태그를 가진 요소를 찾아 id속성의 값을 did로 변경한다.
+
+        $("div").removeAttr("class");
+        //div태그를 가진 요소를 찾아 class속성 자체를 삭제한다.
+
+        //3. 문서 스타일 조작
+        let color = $("div").css("color");
+        console.log(color);
+        //document.getElementsByTagName("div")[0].style.color
+        //div태그를 가진 요소를 찾아 style의 color속성의 값을 꺼내온다.
+
+        $("div").css("color", "red");
+        //document.getElementsByTagName("div")[0].style.color = "red";
+        //div태그를 가진 요소를 찾아 style의 color속성의 값을 red로 변경
+    </script>
+</body>
+</html>

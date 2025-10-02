@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //증감연산자
+        //숫자형 변수의 값을 하나 증가 하거나 감소시키는 연산자
+        let a =5;
+        a++;
+        console.log(a)  //66
+        console.log(a++);   //66   
+        console.log(a)     //7
+        //후위 연산자
+        //증감연산자가 변수 쉬(오른쪽)에 붙어있을때 후위연산자 라고 하고, 해당 라인(줄)이 다 끝난 후 연산을 수행한다.
+
+        let b = 10;
+        console.log(b--) //
+        //b -> 9
+
+        let c = 20;
+        ++c;    //21
+        console.log(++c) //22
+        //전위 연산자
+        //증감연산자가 변수 앞(왼쪽)에 붙어있을떄 전위연산자라고하고, 해당 라인(줄)이 가자먼저 연산한다.
+        //a++
+        //++a 
+        // a = a + 1
+
+        let d = 5;
+        let e = 6;
+        let value = d++ + e++;
+        console.log(value);
+        //휘위연산자는 해당줄이 끝난 후 연산을 수행한다.
+    </script>
+    
+</body>
+</html>

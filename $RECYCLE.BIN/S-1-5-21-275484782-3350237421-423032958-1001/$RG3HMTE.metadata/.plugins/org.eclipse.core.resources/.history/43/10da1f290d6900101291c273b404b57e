@@ -1,0 +1,58 @@
+//07.25º¹½À
+public class text0725 
+{
+
+	
+	public static void main(String[] args) 
+	{
+	 int age = 19;
+		 if(age >= 19)
+		 { System.out.println("À½ÁÖ°¡´É");
+		 }else
+			 { System.out.println("À½ÁÖºÒ°¡");}
+		
+	
+	 
+		int n = 15;
+		switch(n % 2)
+		{
+		case 0  :
+			System.out.println("Â¦¼ö");
+			break;
+		default :
+			System.out.println("È¦¼ö");
+			break;
+		}
+		
+	 int n = 15;
+	 switch(n % 2)
+	 {
+	 case 0 : 
+		 System.out.println("Â¦¼ö");
+		 break;
+	 default : 
+		 System.out.println("È¦¼ö");
+		 break;
+	 }
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	}
+	 
+}
+
+			
+
+

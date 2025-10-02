@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="button" value="버튼" onclick="btn1Click(event)"><br>
+    <input type="button" value="버튼"><br>
+    <input type="button" value="버튼">
+    <script>
+        //이벤트 객체 
+        //html요소에 이벤트가 발생하면 발생한 이벤트에 대한 정보를 이벤트를 실행한 함수에 전달한다.
+        function btn1Click(e){
+            //이벤트 객체를 이벤트에 대한 기본정보
+            console.log(e.type);
+            console.log(e.target);
+            //이벤트 객체의 target는 이벤트가 발생한 html요소
+            console.log(e.target.id);
+            console.log(e.target.style.color)
+
+        }
+    </script>
+    
+</body>
+</html>

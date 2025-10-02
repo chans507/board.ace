@@ -1,0 +1,14 @@
+package javaex14;
+//35. 생성자 오버로딩
+public class Test 
+{
+
+	public static void main(String[] args) 
+	{
+		Car c1 = new Car();
+		
+		System.out.println(c1.name);
+	
+	}
+
+}

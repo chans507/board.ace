@@ -1,0 +1,11 @@
+//32. 정적(static) 멤버 연습
+
+public class Circle 
+{
+	//인스턴스 멤버 : 객체가 생성된 이후 활용가능
+	double PI = 3.145;
+	
+	
+
+
+}

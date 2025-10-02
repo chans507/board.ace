@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //함수
+        //자바의 메서드와 비슷
+        //입력값과 출력값이 있는 코드 블럭
+        //입력값 -> 파라미터
+        //출력값 -> 반환(리턴)값
+        //입력값이 없을수도, 출력값이 없을수도 있다.
+        
+
+        //함수 선언 
+        function a() {
+            console.log("a함수 실행")
+        }
+        //함수 호출
+        a();
+
+        //파마미터가 있는 함수 선언
+        function b(x) {
+            //파라미터 -> 1개
+            //반환값 x
+            console.log(x)
+        }
+
+        b();    //x - > undefined
+        b(25);
+        b("hello");
+
+        //파라미터가 여러개있는 함수 선언
+        function c(x, y ,z){
+            console.log(x);
+            console.log(y);
+            console.log(z);
+        }
+        c(1,2,3)
+        c(true,"hi",2.5)
+
+        //출력값이 있는 함수 선언
+
+        function d(){
+            return "50"
+        }
+        let value = d();
+        console.log(value)
+
+        //파라미터와 출력값이 같이있는 함수 선언
+        function e(x,y){
+            let plus = x + y
+            return plus;
+        }
+
+        let value2 = e(1, 2);    //x ->1, y->2, plus->3
+        console.log(value2)
+        
+
+        function f(a, b) {
+            return a- b;
+        }
+        f(5,2);
+
+        
+    </script>
+</body>
+</html>

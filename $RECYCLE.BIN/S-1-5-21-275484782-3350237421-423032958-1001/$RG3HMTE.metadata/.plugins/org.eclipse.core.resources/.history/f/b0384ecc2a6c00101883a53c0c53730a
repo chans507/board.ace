@@ -1,0 +1,29 @@
+package javaex12;
+
+//31. 클래스 메쏘드 연습
+
+public class Test 
+{
+
+	public static void main(String[] args) 
+	{
+
+		Calculater cal = new Calculater(); 
+		
+		int n = 0;
+		n = cal.Plus(10, 2);
+		System.out.println(n);
+		
+		double d = cal.Plus(1.12, 2.5);
+		System.out.println(d);
+	
+
+		String s = cal.Plus("1000", "2000");
+		System.out.println(s);
+		
+				
+				
+				
+	}
+
+}

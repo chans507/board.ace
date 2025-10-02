@@ -1,0 +1,156 @@
+//7.17(테스트)
+
+public class Text2 
+{
+
+	public static void main(String[] args) 
+	{
+		//n이 짝수인지 홀수인지 
+		int n = 15;
+		if(n %2 ==0) {
+			System.out.println("짝수");
+		}else
+		{
+			System.out.println("홀수");
+		}
+		
+		
+		
+		//20살 이하를 미성년자로
+		int q = 15;
+		String s = "";
+		if(q < 20) {
+			s = "미성년자";
+		}else
+		{
+			s = "성인";
+		}
+			System.out.println(s);
+		
+		//삼항연산자를 짝수홀수
+		int e = 8;
+		s = (e % 2 == 0 ) ? "짝수" : "홀수" ;
+		System.out.println(s);
+		
+		
+			
+			
+		//나이(age)와 성별(gender)
+		//나이가 20살 미만이고 gender = 0 이면 "미성년-여자"
+		//나이가 20살 미만이고 gender = 1 이면 "미성년-남자"		
+		//나이가 20살 이상이고 gender = 0 이면 "성인-여자"		
+		//나이가 20살 이상이고 gender = 1 이면 "성인-남자"			
+		
+		int age =	15;
+		int gender = 0;
+		String w = "";
+		
+		if(age < 20 && gender == 0) 
+		{
+			w = "미성년여자";
+		}else if (age < 20 && gender == 1) 
+		{
+			w = "미성년남자";
+		}else if (age > 20 && gender == 0) 
+		{
+			w = "성인여자";
+		}else if (age > 20 && gender == 1) 
+		{
+			w = "성인남자";
+		}
+		System.out.println(w);
+		
+		
+		
+		//점수가
+		//90~100 : A출력
+		//80~89  : B풀력
+		//70~79  : C출력
+		//60~69  : D출력
+		//60점 이하 : 낙제  출력
+		
+		int score = 85;
+		String p ="";
+		if( score > 90)
+{
+			p="A학점";
+		}else if (score >80) 
+		{
+			p="B학점";
+		}else if (score >70) 
+		{
+			p="C학점";
+		}else if (score >60) 
+		{
+			p="D학점";
+		}else {
+			p="낙제학점";
+		}
+		System.out.println(p);
+		
+		//나이가 
+		//20살 미만이면 "미성년"
+		//20~29살 이면 "20대"
+		//30~39살 이면 "30대"
+		//40~49살 이면 "중년"
+		//50~59살 이면 "장년"
+		//60살 이상이면 노년이라고 출력하세요
+		//성별체크까지 진행하시오
+		
+
+		
+		int ag  = 60;
+		int gen = 1;
+		String h = "";
+		if(ag <20 && gen ==0 ) {
+			h = "미성년-남자";
+		}else if(ag < 20 && gen == 1) {
+			h = "미성년-여자";
+		}else if(ag < 30 && gen == 0) {
+			h = "20대-남자";
+		}else if(ag < 30 && gen == 1) {
+			h = "20대-여자";
+		}else if(ag < 40 && gen == 0) {
+			h = "30데-남자";
+		}else if(ag < 40 && gen == 1) {
+			h = "30대-여자";
+		}else if(ag < 50 && gen == 0) {
+			h = "40대-남자";
+		}else if(ag < 50 && gen == 1) {
+			h = "40대-여자";
+		}else if(ag < 60 && gen == 0) {
+			h = "50대-남자";
+		}else if(ag < 60 && gen == 1) {
+			h = "50대-여자";
+		}else if(ag >= 60 && gen == 0) {
+			h = "노년-남자";
+		}else if(ag >= 60 && gen == 1) {
+			h = "노년-여자";
+		}
+		System.out.println(h);
+				
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+			
+		
+		
+		
+		
+	}
+
+}
+
+
+
+		
+	
+		

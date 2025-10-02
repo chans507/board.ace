@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //조건문
+        //조건에 따라 코드를 실행하고, 실핼하지 않는 구문
+
+        //if
+        //if의 괄호안에 값은 true나 false만 들어올수있다.
+        //괄호안에 값이 true이면 코드블럭 안쪽의 코드를 실행한다.
+        if(true){
+            console.log("참");
+        }
+
+        let age = 5;
+        //만약 나이(age)가 9살 이상이면 "학교에 갑니다" 라고 console에 출력
+        if(age >= 9){
+            console.log("학교에 갑니다")
+        }else{
+            console.log("집에서쉽니다")
+        }
+        //if의 괄호 안에 값이 false이면 else의 코드 블럭 안쪽의 코드가 실행된다.
+        
+        //else if
+        //여러개의 조건이 서로 맞물리지 않고 동작해야할 떄 사용 되는 구문
+        //만약에 age가 8이상이면 "초등학생"
+        //만약에 age가 14이상이면 "중학생"
+        //만약에 age가 17이상이면 "고등학생"
+        //그렇지 않다면 "유치원생"
+
+        age = 17;
+        if(age >= 20 ){
+            console.log("성인")
+        }else if(age >= 17){
+            console.log("고등학생")
+        }else if(age >=14){
+            console.log("중학생")
+        }else if(age >= 8){
+            console.log("초등학생")
+        }else{
+            console.log("유치원생")
+        }
+
+
+    </script>
+</body>
+</html>

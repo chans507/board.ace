@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //지역변수 전역변수
+
+        //전역변수(전역으로 사용가능한 변수)
+        let a = 5;    //전역변수
+
+        if(true){
+        let b= 20;     //(지역변수)
+        }
+
+        function c(){
+            let d = "h";    //(지역변수)
+        }
+
+        let a2 = 50;
+
+        function test1(){
+            let a2 = 20;
+        }
+
+        test1();
+        console.log(a2)
+
+
+    </script>
+    
+</body>
+</html>

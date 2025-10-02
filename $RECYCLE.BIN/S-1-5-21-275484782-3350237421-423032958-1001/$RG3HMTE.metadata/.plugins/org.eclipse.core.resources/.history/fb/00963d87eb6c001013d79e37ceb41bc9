@@ -1,0 +1,27 @@
+package javaex16;
+import java.util.Arrays;
+
+//36. 구조적 프로그래밍을 통한 로또게임 생성
+public class LotteryGame 
+{
+
+	public static void main(String[] args) 
+	{
+		//1~45까지의 숫자를 이용하여 6개의 로또번호를 생성하시오 
+		int []lotto = { 0 , 0 , 0 , 0 , 0 , 0};
+		for(int i = 0; i < 6 ; i++) 
+		{
+			int n = ((int)(Math.random() * 1000000)) % 45 + 1;
+		}
+		Arrays.sort(lotto);
+		for(int x :lotto)
+		{
+			System.out.printf("[%02d]",x );
+		}
+		System.out.println("");
+		
+
+
+	}
+
+}

@@ -1,0 +1,24 @@
+//07.28복습
+public class text0728 
+{
+
+	
+	public static void main(String[] args) 
+	{
+		int age = 19;
+		String s = "";
+		if(age >= 19)
+		{
+			"음주가능";
+		}else {
+			"음주불가능";
+		}
+		System.out.println(s);
+	}
+	 
+	 
+}
+
+			
+
+

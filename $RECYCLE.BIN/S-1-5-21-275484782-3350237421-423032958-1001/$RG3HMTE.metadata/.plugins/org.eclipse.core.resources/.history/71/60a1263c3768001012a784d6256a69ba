@@ -1,0 +1,74 @@
+//21. 배열 정렬
+import java.util.*;
+
+public class ArraySort 
+{
+
+	public static void main(String[] args) 
+	{
+		int []ary = {23, 45, 1, 99, 200, 33, 50, 300};
+		//배열의 원소중에 가장 작은값,큰값을 찾아서 화면에 출력하세요.
+		
+		int min = ary[0];
+		int max = ary[0];
+		for(int i =0; i < ary.length; i++)
+	
+		{
+			if(min > ary[i]) min = ary[i];
+			if(max < ary[i]) max = ary[i];
+		}
+		
+		System.out.println(min);
+		System.out.println(max);
+		
+		for(int n :ary)
+		{
+			if (n < min) min = n;
+			if (n > max) min = n;
+		}
+		System.out.println(min);
+		System.out.println(max);	
+		
+		
+		int[] score = {40, 20, 44, 67, 11, 55};
+		//score 배열을 오름차순으로 정렬하시오
+		for(int x = 0; x < score.length; x++)
+		{
+			for(int y =(x + 1); y < score.length; y++)
+			{
+				if( score[x] > score[y])
+				{
+					int temp = score[x];
+					score[x] = score[y];
+					score[y] = temp;
+				}
+			}
+		}
+		for(int n : score)
+		{
+			System.out.println(n);
+		}
+		
+		for(int x = 0; x < score.length; x++)
+		{
+			for(int y =(x + 1); y < score.length; y++)
+			{
+				if( score[x] < score[y])
+				{
+					int temp = score[x];
+					score[x] = score[y];
+					score[y] = temp;
+				}
+			}
+		}
+		System.out.println("내림차순");
+		Arrays.sort(lotto);
+		for(int n : score)
+		{
+			System.out.println(n);
+		}		
+		
+
+	}
+
+}

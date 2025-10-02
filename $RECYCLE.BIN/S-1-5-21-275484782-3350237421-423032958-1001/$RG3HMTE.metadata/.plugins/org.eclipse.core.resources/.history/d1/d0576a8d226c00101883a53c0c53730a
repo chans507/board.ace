@@ -1,0 +1,15 @@
+package javaex12;
+
+
+public class Test 
+{
+
+	public static void main(String[] args) 
+	{
+		Calculater c = new Calculater();
+		c.add(100,200);
+		
+		
+	}
+
+}

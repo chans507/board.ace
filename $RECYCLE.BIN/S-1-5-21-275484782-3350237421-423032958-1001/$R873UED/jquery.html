@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color:red;
+        }
+        /* p태그 선택자 */
+
+        .dclass{
+            color:blue;
+        }
+        /* 클래스 선택자 (dclass) */
+
+        #did{
+            color:violet;
+        }
+        /* 아이디 선택자 (did) */
+
+        div[name="dname"]{
+            color:aqua;
+        }
+        /* 속성 선택자 (name이 dname인) */
+    </style>
+    <script src="jquery-3.7.1.min.js"></script>
+    <!-- 
+        DOM과 관련된 객체를 찾아오기 쉽게 만든 라이브러리  
+        html요소에 이벤트를 부여하기 쉽게 만든 라이브러리
+    -->
+</head>
+<body>
+    <div id="did">div1</div>
+    <div class="dclass">div2</div>
+    <div class="dclass">div3</div>
+    <div name="dname">div4</div>
+    <p>p1</p>
+
+    <script>
+        //1. 자바스크립트로 id가 did인 html요소 찾아오기
+        let did1 = document.getElementById("did");
+        //jquery로 변경
+        let did2 = $("#did");
+        console.log(did1);
+        console.log(did2);
+
+        //2. 자바스크립트로 class가 dclass인 요소들 찾아오기
+        let dclass1 = document.getElementsByClassName("dclass");
+        //jquery로 변경
+        let dclass2 = $(".dclass");
+        console.log(dclass1);
+        console.log(dclass2);
+
+        //자바스크립트로 찾아온 html요소(dclass1)의 배경색을 purple로 변경
+        for(let i = 0; i < dclass1.length; i ++){
+            dclass1[i].style.backgroundColor = "purple";
+        }
+
+        //jquery로 찾아온 html요소(dclass2)의 배경색을 orange로 변경
+        dclass2.css("background-color", "orange");
+        dclass2.text("변경");
+
+        //3. 자바스크립트로 name이 dname인 요소들 찾아오기
+        document.getElementsByName("dname");
+        //jquery로 변경
+        $("div[name='dname']")
+
+        //4. 자바스크립트로 p태그 요소들 찾아오기
+        document.getElementsByTagName("p");
+        //jquery로 변경
+        $("p");
+    </script>
+</body>
+</html>

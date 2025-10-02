@@ -1,0 +1,16 @@
+package javaex12;
+
+
+public class Test 
+{
+
+	public static void main(String[] args) 
+	{
+		Calculater c = new Calculater();
+		int k = c.add(100, 200);
+		System.out.println(k);
+		
+		
+	}
+
+}

@@ -1,0 +1,16 @@
+//27. 자동차와 타이어 정보 표현을 위한 Tire class
+
+public class test {
+
+	
+	
+	public static void main(String[] args) 
+	{
+		Tire tire = new Tire();
+		tire.production = "넥센타이어";
+		tire.inch       = 21;
+		
+		
+		
+	}
+}

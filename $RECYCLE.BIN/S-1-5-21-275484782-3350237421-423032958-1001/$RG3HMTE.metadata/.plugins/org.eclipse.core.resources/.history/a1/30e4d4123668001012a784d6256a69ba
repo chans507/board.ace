@@ -1,0 +1,14 @@
+//22. 로또 조합하기
+import java.util.*;
+public class LottoTest {
+
+	public static void main(String[] args) 
+	{
+		//로또 번호(1~45) 1개(1줄)을 생성하시오.
+		//int[] lotto = {0,0,0,0,0,0}
+		
+		for 
+		
+	}
+
+}

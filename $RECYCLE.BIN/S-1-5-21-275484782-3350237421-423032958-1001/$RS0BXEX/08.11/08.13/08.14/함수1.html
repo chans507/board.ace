@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        //함수
+        //입력값을 이용해서 출력값을 만드는 일련의 코드블럭
+        //함수의 정의(선언)
+        function a(){
+            console.log("함수 실행!");
+        }
+        a();    
+        a();
+        //파마리터가 있는 함수 정의
+        function b(x){
+            console.log(x)
+        }
+        
+        b("hi");
+        b(55)
+        b(true)
+
+        //파라미터가 여러개 있는 함수 정의
+        function c(x,y){
+            console.log( x + y );
+        }
+
+        c(12,21);   //x->1, y->2
+        c(5.5, 2); 
+        c("안녕", "하세오")
+        c("h", 2)
+        c(1, true); 
+        
+        //반환값이 있는 함수 정의
+        function d(){
+            return 55;
+        }
+
+        let x = d();
+        console.log(x)
+
+
+        //파라미터
+
+        function square(value){
+            return value * value;
+        }
+
+        let y = square(5);
+        console.log(y);
+
+    </script>
+    
+</body>
+</html>

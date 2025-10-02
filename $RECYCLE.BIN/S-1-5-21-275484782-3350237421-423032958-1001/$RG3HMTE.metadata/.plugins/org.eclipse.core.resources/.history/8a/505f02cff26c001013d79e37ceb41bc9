@@ -1,0 +1,22 @@
+package javaex16;
+//37. 객체지향 프로그래밍을 통한 로또게임 생성
+public class MyLotto 
+{
+	public int GetRandom()
+	{
+		int rnd =  (int)(Math.random() * 10000) % 45 + 1;
+		return rnd;
+	}
+	
+	//로또 번호 6개를 생성한다.
+	
+	public void PickUP()
+	{
+		
+	}
+	
+	public void PrintInfo()
+	{
+
+	}
+}

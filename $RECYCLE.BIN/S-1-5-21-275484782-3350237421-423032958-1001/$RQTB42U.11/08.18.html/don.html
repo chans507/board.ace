@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>html</div>
+    <div>css</div>
+    <span>javascript</span>
+    <p>java</p>
+    <p>jsp</p>
+    <script>
+        //DOM
+        //자바스크립트이 사용목적
+        //1. html요소 조작(css변경, 내용을번경, html추가, 삭제)
+        //2. html요소에 이벤트(클릭, 키보드 등) 부여
+
+        //DOM -> Document Object Model(문서 객체 모델)
+        //html페이지(문서)가 브라우저에서 렌더링(화면표출)될 떄 자바스크립트 코드로 접근할 수 있게끔 객체화 해서 만들어준다.
+
+
+        console.log(document.body)
+        //DOM객체의 최상위 요소는 document이다.
+
+        //자바스크립트를 이용한 html요소 찾기 
+        //1. 태그이름
+
+        let divs = document.getElementsByTagName("div")
+
+        console.log(divs)
+
+        let spans = document.getElementsByTagName("span")
+        console.log(spans)
+
+        //아이디 속성 값
+
+        let a = document.getElementById("a")
+        console.log(a);
+        a.style.color = "blue";
+        a.style.height = "50px";
+
+        a.addEventListener("click",function()
+        {
+            alert("아이디 a 요소 클릭!");
+        });
+
+
+
+    </script>
+    
+</body>
+</html>

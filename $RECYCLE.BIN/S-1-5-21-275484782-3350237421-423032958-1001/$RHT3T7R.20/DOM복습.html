@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span id="a">text</span>
+    <script>
+        //DOM -> html태그들을 자바스크립트에서 접근할 수있도록 만들어진 결과물
+        //브라우저에서 html페이지가 로딩될떄 DOM트리 생성 
+        //Domcument object Model
+        
+        let a =[];  //빈 배열
+        let b ={};  //빈 객체 
+
+        let c = {
+            name : "홍길동",
+            age  : 20,
+            gender : "M",
+            fn : function(){
+                console.log("c의 fn함수 호출")
+            }
+        }
+        //키 밸류 데이터 구조
+
+        console.log(c.name);
+
+        function fn(name){
+            console.log(name);
+        }
+        
+        c.fn();
+
+          //name속성의 값이 dclass인 html요소들을 가져오는 자바스크립트 코드
+            document.getElementsByClassName("dclass");
+
+            //name속성의 값이 dname인 html요소들을 가져오는 자바스크립트 코드 
+            document.getElementsByName("dname");
+
+                
+            console.log(document.getElementById("a"));
+            let el = document.getElementById("a");
+            console.log(el)
+
+
+            //dom요소(html태그)의 속성값
+            //el -> span#a
+            
+            console.log(el.tagName)
+
+            // .a{} a클래스
+            // #a{} a아이디
+            //  a{} a태그
+            console.log(el.innerText);
+            //el의 태그안의 텍스트 값 -> text
+
+
+            el.id = "b";
+            //el의 id속성의 값을 b로 변경
+
+            el.calssname= "dclass";
+            //el의 class속성의 값을 dclass로 "생성,추가"
+
+            el.innerText = "변경!";
+            //el의 태그안에 텍스트를 "변경!"오 변경
+
+            el.innerText = "<div>추가</div>"
+            //innerText로는 html태그를 넣어도 html처렁 해석되지않는다.
+
+            el.innerHTML = "수정!";
+            el.innerHTML = "<div style='color:'>추가</div>"
+
+            //dom요소의 스타일 속성에 접근
+            console.log(el.style.color);
+            console.log(el.style.backgroundcolor);
+
+            el.style.color = "red";
+            div.style.backgroundcolor = "+purple";
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

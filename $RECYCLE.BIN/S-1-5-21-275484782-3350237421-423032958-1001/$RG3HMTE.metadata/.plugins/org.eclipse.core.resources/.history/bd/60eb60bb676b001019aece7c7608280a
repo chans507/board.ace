@@ -1,0 +1,31 @@
+//07.28복습
+public class text0728 
+{
+
+	
+	public static void main(String[] args) 
+	{
+	
+		
+		//while 반복문 1~10까지 출력
+		
+		int n = 0;
+		while(n < 10)
+		{
+			n++;
+			System.out.println(n);
+		}
+
+		
+		
+		
+		
+		
+	}
+	 
+	 
+}
+
+			
+
+

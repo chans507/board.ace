@@ -1,0 +1,23 @@
+
+public class test03 
+{
+
+	public static void main(String[] args) 
+	{
+		
+		//age가 19살 이상이고 gender가 0이면"성인 남자"라고 출력하고
+		//age가 19살 이상이고 gender가 1이면"성인 여자"라고 출력하고
+		//age가 19살 미만이고 gender가 0이면"미성년 남자"라고 출력하고		
+		//age가 19살 미만이고 gender가 0이면"미성년 여자"라고 출력한다	
+		int age = 18;
+		int gender = 0;
+		String msg = "";
+		msg = ( age >= 19 ) ? "성인" : "미성인";
+		msg += "";
+		
+		
+		
+		
+		
+	}
+}

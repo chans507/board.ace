@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div onclick="a()">1</div>
+    <div id = "div2">2</div>
+    <div id = "div3">3</div>
+    <script>
+        //자바스크립트의 이벤트
+        //클릭, 키보드입력, 체크박스 상태 변경
+
+
+        //html요소에 이벤트 부여 방법 
+        //1. html의 이벤트 속성
+        function a(){
+            alert("1번클릭");
+            console.log("1번클릭");
+            obj.style.color="purple";
+        }
+        
+        //2. DOM객체의 이벤트 속성 
+        let div2 = document.getElementById("div2");
+        div2.onclick = function(){
+            alert("2번클릭!")
+            console.log(this);
+            this.style.coler="red";
+        }
+
+        //3. DOM객체에 이벤트 리스너 등록
+
+        let div3 = document.getElementById("div3")
+        div3.addEventListener("click", function(){
+            alert("3번클릭")
+            this.style.color = "blue";
+        });
+
+        //콜백
+        //함수에서 다른 함수 호출
+    
+
+    </script>
+</body>
+</html>

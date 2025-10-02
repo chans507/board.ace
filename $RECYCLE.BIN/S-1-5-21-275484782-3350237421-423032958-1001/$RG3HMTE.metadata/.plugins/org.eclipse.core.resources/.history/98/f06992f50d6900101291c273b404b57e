@@ -1,0 +1,42 @@
+//07.25복습
+public class text0725 
+{
+
+	
+	public static void main(String[] args) 
+	{
+	 int age = 19;
+		 if(age >= 19)
+		 { System.out.println("음주가능");
+		 }else
+			 { System.out.println("음주불가");}
+		
+	
+	 int n =0;
+	 while(n < 10)
+	 {
+		 n++
+		 System.out.println(n);
+
+	 }
+		 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	}
+	 
+}
+
+			
+
+
